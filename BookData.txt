@@ -1,0 +1,20 @@
+1#//#The Great Gatsby#//#F. Scott Fitzgerald#//#4
+2#//#1984#//#George Orwell#//#5
+3#//#To Kill a Mockingbird#//#Harper Lee#//#1
+4#//#Pride and Prejudice#//#Jane Austen#//#5
+5#//#The Hobbit#//#J.R.R. Tolkien#//#6
+6#//#Clean Code#//#Robert C. Martin#//#3
+7#//#Algorithms#//#Hatem Alkurdi#//#5
+8#//#Brave New World#//#Aldous Huxley#//#4
+9#//#The Catcher in the Rye#//#J.D. Salinger#//#3
+10#//#Moby Dick#//#Herman Melville#//#1
+11#//#War and Peace#//#Leo Tolstoy#//#3
+12#//#The Alchemist#//#Paulo Coelho#//#6
+13#//#Crime and Punishment#//#Fyodor Dostoevsky#//#2
+14#//#The Little Prince#//#Antoine de Saint-Exupery#//#5
+15#//#Animal Farm#//#George Orwell#//#4
+16#//#Introduction to Algorithms#//#Thomas H. Cormen#//#3
+17#//#The C++ Programming Language#//#Bjarne Stroustrup#//#4
+18#//#Design Patterns#//#Erich Gamma#//#2
+19#//#Les Miserables#//#Victor Hugo#//#3
+20#//#The Odyssey#//#Homer#//#4
